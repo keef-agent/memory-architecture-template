@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Memory files (optional — you may want to commit these to your project)
+# Uncomment if you don't want to track memory in git:
+# memory/store.jsonl
+# memory/*.md
+# memory/archive/
+
+# OS
+.DS_Store
+Thumbs.db
